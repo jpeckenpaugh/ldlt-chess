@@ -1,3 +1,5 @@
+#![allow(clippy::needless_range_loop)]
+
 //! Perft coverage for chess move generation.
 
 use ldlt_chess::{ChessState, MoveBuffer};

@@ -1,3 +1,5 @@
+#![allow(clippy::needless_range_loop)]
+
 //! Perft from the starting chess position.
 
 use ldlt_chess::{ChessState, MoveBuffer};
