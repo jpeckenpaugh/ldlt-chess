@@ -1,5 +1,6 @@
 #![no_std]
 #![forbid(unsafe_code)]
+#![allow(clippy::needless_range_loop)]
 
 //! Pure `#![no_std]` Chess state machine and move generator (`chess_sm.rs`).
 //!
